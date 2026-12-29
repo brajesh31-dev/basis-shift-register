@@ -5,14 +5,15 @@ export const presets=[initial,{a:-1,b:0,c:0,d:1,x:2,y:1},
 export const square=[[0,0],[1,0],[1,1],[0,1]];
 export const valid=s=>["a","b","c","d","x","y"].every(k=>
  Number.isInteger(s[k])&&s[k]>=-2&&s[k]<=2);
+const canonicalZero=v=>v===0?0:v;
 export function transform(s,p){
  const [x,y]=p;
- return [s.a*x+s.b*y,s.c*x+s.d*y];
+ return [canonicalZero(s.a*x+s.b*y),canonicalZero(s.c*x+s.d*y)];
 }
 export const plot=p=>[120+12*p[0],120-12*p[1]];
 export function inspect(s){
  if(!valid(s))throw new RangeError("Use integer coordinates and coefficients −2 to 2");
- const det=s.a*s.d-s.b*s.c;
+ const det=canonicalZero(s.a*s.d-s.b*s.c);
  const rank=det!==0?2:[s.a,s.b,s.c,s.d].some(v=>v!==0)?1:0;
  const orientation=det>0?"preserved":det<0?"reversed":"collapsed";
  return {det,rank,orientation,area:Math.abs(det),basis:[transform(s,[1,0]),transform(s,[0,1])],
