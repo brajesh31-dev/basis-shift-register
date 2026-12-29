@@ -1,0 +1,16 @@
+name: Transformation or layout discrepancy
+description: Report reproducible abstract matrix behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: matrix
+    attributes:
+      label: Matrix entries, probe coordinates, draft or applied state
+    validations:
+      required: true
+  - type: textarea
+    id: values
+    attributes:
+      label: Expected and observed coordinates, browser and viewport
+    validations:
+      required: true
