@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Basis Shift Register — 2D linear maps</title>
+<meta name="description" content="Explore bounded integer linear transformations, basis vectors, determinant and plane orientation.">
+<link rel="canonical" href="https://brajesh31-dev.github.io/basis-shift-register/">
+<link rel="stylesheet" href="./style.css"><link rel="icon" href="./art/register.svg"></head>
+<body><a class="skip" href="#bench">Skip to basis bench</a>
+<header><span>BASIS SHIFT / REGISTER</span><span>PLANE STUDIES · PLATE 02</span></header>
+<main><section class="intro"><div><p class="label">MAP THE BASIS / FOLLOW THE PLANE</p>
+<h1>Two vectors.<br>One transformation.</h1>
+<p>Explore exact two-dimensional linear maps with integer coefficients. The source unit square, coordinate basis and a probe point map to a new location. The determinant describes signed area scaling and orientation, not real-world navigation or engineering.</p></div>
+<img src="./art/register.svg" alt="Original overlapping basis vectors and geometric plate" width="180" height="120"></section>
+<div class="bench" id="bench"><section class="plate"><p class="label">APPLIED / SOURCE AND IMAGE</p>
+<div class="plots"><figure><figcaption>Source (standard basis)</figcaption><svg id="source" viewBox="0 0 240 240" role="img" aria-label="Applied source plane"></svg></figure>
+<figure><figcaption>Applied image</figcaption><svg id="image" viewBox="0 0 240 240" role="img" aria-label="Applied transformed plane"></svg></figure>
+<figure><figcaption>Draft image</figcaption><svg id="draft-image" viewBox="0 0 240 240" role="img" aria-label="Draft transformed plane"></svg></figure></div>
+<p id="applied-receipt" class="receipt"></p><p id="basis-receipt"></p>
+<p id="probe-receipt"></p><p id="draft-receipt" class="receipt draft"></p>
+<p class="label">APPLIED / UNIT SQUARE VERTICES</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable vertex table">
+<table><caption>Source and transformed coordinates, exact integers</caption>
+<thead><tr><th scope="col">Vertex</th><th scope="col">Source</th><th scope="col">Image</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>All three planes share the same scale. Blue is the first basis vector, red the second, and the probe is the dark point. If vectors collapse or overlap, exact receipts describe their coordinates.</p></section>
+<aside><p class="label">LINEAR MAP CONTROL / DRAFT</p>
+<div class="matrix"><label for="a">a (row 1 col 1)<input id="a" type="number" min="-2" max="2" step="1" value="1"></label>
+<label for="b">b (row 1 col 2)<input id="b" type="number" min="-2" max="2" step="1" value="1"></label>
+<label for="c">c (row 2 col 1)<input id="c" type="number" min="-2" max="2" step="1" value="0"></label>
+<label for="d">d (row 2 col 2)<input id="d" type="number" min="-2" max="2" step="1" value="1"></label></div>
+<label for="x">Probe x</label><input id="x" type="number" min="-2" max="2" step="1" value="2">
+<label for="y">Probe y</label><input id="y" type="number" min="-2" max="2" step="1" value="-1">
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p>
+<h2>Study maps</h2><div class="presets" id="presets"></div>
+<p>All controls are integers from −2 to 2. Drafts are separate from the applied map; invalid typed values cannot apply. Inputs are abstract coordinates, not real measurements.</p>
+</aside></div>
+<section class="notes"><h2>Read the map</h2><p>Reference: <a href="https://math.mit.edu/~djk/18_022/chapter16/section01.html">MIT matrices and linear transformations</a> and <a href="https://math.mit.edu/~djk/18_022/chapter17/section01.html">determinants</a>. The matrix columns are the images of the standard basis vectors; determinant ad−bc gives signed unit-square area, zero indicates collapse.</p></section>
+</main><footer>Independent linear algebra · abstract plane coordinates · no stored data</footer><script type="module" src="./app.mjs"></script></body></html>
