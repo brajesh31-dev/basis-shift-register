@@ -30,7 +30,7 @@ async function run(browser,url,width,motion){
   };
   await p.waitForFunction(()=>document.querySelector("#image .shape"));
   const shape=id=>p.locator("#"+id+" .shape").getAttribute("points");
-  const basis=async(id,i)=>p.locator("#"+id+" [data-basis="+i+"]").evaluate(el=>
+  const basis=async(id,i)=>p.locator("#"+id+" [data-basis=\""+i+"\"]").evaluate(el=>
     [el.getAttribute("x2"),el.getAttribute("y2")]);
   const probe=async id=>p.locator("#"+id+" .probe").evaluate(el=>
     [el.getAttribute("cx"),el.getAttribute("cy")]);
