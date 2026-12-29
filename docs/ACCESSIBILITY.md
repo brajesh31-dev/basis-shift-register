@@ -1,0 +1,3 @@
+# Accessibility
+
+Native bounded numeric inputs and buttons operate by keyboard and touch. Labels identify matrix row/column and probe coordinate. Separate applied and draft text receipts identify determinant, rank, area and orientation. The basis and probe coordinate receipts and native vertex table complement color-coded diagrams, including overlapping and collapsed vectors. The table has a caption, headers and a keyboard-focusable local scroll region. All three diagrams share coordinate scale. The responsive layout reflows and has no motion, flashing, remote fonts or audio. Browser tests cover representative widths and reduced-motion settings; no formal accessibility certification.
