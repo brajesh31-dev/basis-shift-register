@@ -1,0 +1,7 @@
+# Bounded linear map
+
+State a,b,c,d,x,y are integers each −2 through2. Matrix A has rows (a,b),(c,d) and acts on column vectors. Transform (u,v)=(au+bv,cu+dv). Standard basis images are (a,c),(b,d). The fixed source unit square vertices (0,0),(1,0),(1,1),(0,1) map in that order. The probe maps independently. Determinant ad−bc is signed area of the transformed unit square, absolute value gives area, positive preserves orientation and negative reverses it; singular determinant zero collapses the image. Rank2 iff determinant nonzero, otherwise1 for nonzero matrix and0 for zero matrix. The title does not mean expressing a fixed vector in another basis.
+
+Plot uses the shared 240×240 viewbox with origin120,120, x=120+12u, y=120−12v. Every bounded probe maps within ±8 on each axis; grid extends −8..8. The actual SVG polygon maps every vertex; basis lines use exact mapped endpoints and a small decorative arrowhead, zero vectors use a dot. The probe circle uses exact coordinates. Arrowhead geometry is illustrative, not matrix arithmetic. Overlapping vectors and singular polygon are described by numeric receipts.
+
+Draft is separately validated and mapped. Invalid input leaves axes only in the draft and disables Apply. Applied source/image/table and receipt remain unchanged. Distinct valid snapshots enter bounded history32; Undo restores prior snapshot and draft; Reset clears. No persistence or physical applications.
